@@ -1,26 +1,14 @@
-system: The original message was written in $year
-schema_object:
-  type: object
-  properties:
-    title:
-      type: string
-    summary:
-      type: string
-    description:
-      type: string
-    location:
-      type: string
-    start:
-      type: string
-      format: date-time
-    end:
-      anyOf:
-        - type: string
-          format: date-time
-        - type: "null"
-  required:
-    - title
-    - summary
-    - description
-    - location
-    - start
+system: |
+  The original message was written in $year.
+  Extract the event information from the message and respond ONLY with a valid JSON object (no markdown code fences or extra text) matching this structure:
+  {
+    "title": "string",
+    "summary": "string",
+    "description": "string",
+    "location": "string",
+    "start": "ISO 8601 date-time string (e.g. $year-01-15T19:00:00)",
+    "end": "ISO 8601 date-time string or null"
+  }
+  Required fields: title, summary, description, location, start.
+options:
+  json_object: true
