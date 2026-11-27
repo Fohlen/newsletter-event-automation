@@ -18380,4 +18380,46 @@ DESCRIPTION:Wer darf in unserer Gesellschaft Kinder bekommen und wer nicht
  lden.
 LOCATION:Bunter Buchladen
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Die Theatergruppe ChiBäm des bhz Stuttgart zeigt eine Produktion 
+ zu Body Positivity\, Körperbildern von Menschen mit Behinderung\, Lust\, 
+ Beziehungen und Selbstbestimmung.
+DTSTART:20261128T160000
+DTEND:20261128T235959Z
+DTSTAMP:20261127T213628Z
+UID:9c88f38e-3336-4f7c-853a-664bc204e80d
+DESCRIPTION:Club Voltaire lädt ein: Die Theatergruppe ChiBäm des bhz Stu
+ ttgart spielt am Samstag\, 28. November\, um 16 Uhr in der Tübinger Musik
+ schule (Saal) ihre neue Produktion „Und ob wir Lust haben!“. Mit Offen
+ heit\, Humor und Mut wirft das Theaterstück einen Blick auf Body Positivi
+ ty und Körperbilder von Menschen mit Behinderung. Das Stück erzählt von
+  Lust\, Beziehungen und Selbstbestimmung – und scheut sich nicht\, Vorur
+ teile\, Grenzüberschreitungen und das Recht auf Nähe sichtbar zu machen.
+  Die Inszenierung verbindet gespielte Szenen und Videos. Aus eigenen Erfah
+ rungen\, Gedichten und Fachbeiträgen ist eine berührende und manchmal un
+ bequeme Auseinandersetzung entstanden\, die bewegen\, zum Nachdenken einla
+ den und eingefahrene Denkmuster aufbrechen soll. Eintritt frei. Reservieru
+ ng über reservierung@club-voltaire.net. Mit freundlicher Unterstützung d
+ er Universitätsstadt Tübingen\, Stabsstelle Gleichstellung und Integrati
+ on. Kontakt: Joschi Lerchenmüller\, +49-176-63045154.
+LOCATION:Tübinger Musikschule (Saal)\, Frischlinstr. 4\, Tübingen
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Einladung zum offenen Lese- und Diskussionskreis am 3. Dezember 20
+ 26 von 19 bis 21 Uhr im Blauen Haus (Weststadttreff).
+DTSTART:20261203T190000
+DTEND:20261203T210000Z
+DTSTAMP:20261127T213628Z
+UID:3a1b5c78-535a-41f4-8edd-f8e42befdd41
+DESCRIPTION:Angesichts des Internationalen Tags gegen Gewalt an Frauen und
+  Kindern möchten wir uns gegenseitig empowern und über sexualisierte Gew
+ alt sprechen. Impulse kommen aus Sophia Fritz' Buch „Der Mann das Opfer
+ “ (insbesondere Kapitel „Die Scham muss die Seite wechseln“) sowie a
+ us dem ZEIT-Artikel „Nein heißt Nein. Aber was heißt ja?“ von Livia 
+ Sarai Lergenmüller (25.11.26). Wir lesen\, diskutieren und reden über da
+ s\, was uns bewegt. Das Zusammenkommen versteht sich als mutiger Raum\, in
+  dem wir voneinander und miteinander lernen und dabei Bedürfnisse und Gre
+ nzen achten. Für warmen Tee und Plätzchen ist gesorgt.
+LOCATION:Blaues Haus (Weststadttreff)
+END:VEVENT
 END:VCALENDAR
