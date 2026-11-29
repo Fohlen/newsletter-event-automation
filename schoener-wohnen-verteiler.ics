@@ -18422,4 +18422,34 @@ DESCRIPTION:Angesichts des Internationalen Tags gegen Gewalt an Frauen und
  nzen achten. Für warmen Tee und Plätzchen ist gesorgt.
 LOCATION:Blaues Haus (Weststadttreff)
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Punkband aus Indianapolis\, Indiana\, live im Blauen Salon. Einlas
+ s 20:00 Uhr\, Beginn 21:00 Uhr\, Eintritt frei.
+DTSTART:20261201T210000
+DTEND:20261201T235959Z
+DTSTAMP:20261129T013547Z
+UID:d5bf0421-12aa-4026-838e-0e93331283e4
+DESCRIPTION:Pat and the Pissers\, vierköpfige Punkband aus Indianapolis\,
+  Indiana\, spielen am Dienstag\, 01. Dezember\, im Blauen Salon. Die Band 
+ präsentiert ihren rasanten und wilden Hardcore-Punkrock und ihr aktuelles
+  Album „How It’s Done“ (2025). Einlass: 20:00 Uhr\, Beginn: 21:00 Uh
+ r. EINTRITT FREI! Hinweis: Ab September 2026 starten alle Konzerte um 21:0
+ 0 Uhr.
+LOCATION:Blauer Salon\, Tübingen
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kunstmarkt mit über 25 Kunsthandwerker*innen aus Baden-Württembe
+ rg\, geöffnetem Café und handgemachten Geschenken.
+DTSTART:20261219T120000
+DTEND:20261219T180000Z
+DTSTAMP:20261129T013547Z
+UID:9fec2730-f359-4768-ae52-25b219f3e8d5
+DESCRIPTION:Das Queere Zentrum Tübingen veranstaltet am Samstag\, den 19.
+ 12.2026\, von 12 bis 18 Uhr einen Kunstmarkt in seinen Räumlichkeiten. Ü
+ ber 25 Kunsthandwerker*innen aus ganz Baden-Württemberg wirken mit und st
+ ellen aus. Das Café ist während des Marktes geöffnet und bietet neben h
+ andgemachten Geschenken für die Feiertage auch die Möglichkeit\, mit Fre
+ und*innen zu entspannen und die Zeit zu genießen.
+LOCATION:Queeres Zentrum Tübingen
+END:VEVENT
 END:VCALENDAR
