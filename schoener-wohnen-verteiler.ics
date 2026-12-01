@@ -18452,4 +18452,18 @@ DESCRIPTION:Das Queere Zentrum Tübingen veranstaltet am Samstag\, den 19.
  und*innen zu entspannen und die Zeit zu genießen.
 LOCATION:Queeres Zentrum Tübingen
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vegan meal on a donation basis at Fruchtschranne\, with tea and ba
+ ckground music.
+DTSTART:20261130T190000
+DTEND:20261130T235959Z
+DTSTAMP:20261201T030531Z
+UID:4ae6c8fb-e482-451a-9702-5e39d4871557
+DESCRIPTION:KüfA stands for 'Küche für Alle' (Kitchen for All). Enjoy a
+  vegan meal on a donation basis: those who can give more may give more\, a
+ nd those with less can give less or nothing. Tea and background music will
+  be provided. Discrimination of any kind is not tolerated except against b
+ ad food. Come in large numbers!
+LOCATION:Bei der Fruchtschranne 6\, 72070 Tübingen
+END:VEVENT
 END:VCALENDAR
