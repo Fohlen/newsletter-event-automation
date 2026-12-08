@@ -18667,4 +18667,41 @@ DESCRIPTION:Am Jahresende gibt es wie in den vergangenen Jahren einen anti
   der Rosa Luxemburg Stiftung Baden-Württemberg durchgeführt.
 LOCATION:Epplehaus
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Antifaschistische Mahnwache gegen die drohende AfD-Regierungsbetei
+ ligung in Sachsen-Anhalt\, mit Solidaritätsbotschaften\, Austausch und Sp
+ endenaufruf.
+DTSTART:20261208T180000
+DTEND:20261208T235959Z
+DTSTAMP:20261208T234514Z
+UID:33982c2d-29bf-40cb-8f99-77597c4f3550
+DESCRIPTION:Aufruf zur antifaschistischen Mahnwache am 8. Dezember 2026 ab
+  18 Uhr auf dem Marktplatz in Tübingen anlässlich der drohenden AfD-Mach
+ tübernahme in Sachsen-Anhalt. Es wird dazu aufgerufen\, Schilder mit Soli
+ daritäts-Botschaften mitzubringen. Ziel ist es\, über Ängste und Wut zu
+  sprechen\, eine Solidaritätsbotschaft nach Sachsen-Anhalt zu senden und 
+ Spenden für bedrohte Projekte zu sammeln. Die Veranstalter betonen\, dass
+  Sachsen-Anhalt zum Experimentierraum der extremen Rechten zu werden droht
+  und dass auch Akteure aus dem Kreis Tübingen am republikweiten Rechtsruc
+ k mitarbeiten\, darunter der Kopp-Verlag in Rottenburg und ein Oberbürger
+ meister\, der eine Koalition mit der Höcke-AfD empfiehlt.
+LOCATION:Tübingen\, Marktplatz
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Politscher Kino-Abend über den spanischen Bürgerkrieg und den Wi
+ derstand von Anarchist:innen\, Kommunist:innen und Linken\, mit einem Film
+  nach George Orwells Tagebüchern.
+DTSTART:20261211T190000
+DTEND:20261211T204500Z
+DTSTAMP:20261208T234514Z
+UID:c3a054a0-91f4-4675-8a5e-d3f3bab21ae4
+DESCRIPTION:Filmreihe zum Widerstand gegen die faschistischen Generäle im
+  spanischen Bürgerkrieg. Gezeigt wird „Land und Freiheit“ (105 Min\, 
+ deutsch)\, ein Spielfilm über einen englischen Interbrigadisten in einer 
+ Einheit der POUM\, orientiert an den Tagebuchaufzeichnungen von George Orw
+ ell. Der Film thematisiert Konflikte zwischen der moskauhörigen Kommunist
+ ischen Partei Spaniens und den Milizen der anarchistischen FAI und der POU
+ M. Eintritt frei. Einlass 18:30 Uhr\, Filmbeginn 19:00 Uhr.
+LOCATION:Linkes Zentrum Trude Lutz\, Nauklerstr. 50\, 72074 Tübingen
+END:VEVENT
 END:VCALENDAR
