@@ -18704,4 +18704,51 @@ DESCRIPTION:Filmreihe zum Widerstand gegen die faschistischen Generäle im
  M. Eintritt frei. Einlass 18:30 Uhr\, Filmbeginn 19:00 Uhr.
 LOCATION:Linkes Zentrum Trude Lutz\, Nauklerstr. 50\, 72074 Tübingen
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Österbar am 14.12. ab 19 Uhr im Leibnizhaus 3 mit dem Motto Anti 
+ Repression\; es wird für die Unterstützung von Betroffenen staatlicher R
+ epression gesammelt.
+DTSTART:20261214T190000
+DTEND:20261214T235959Z
+DTSTAMP:20261210T033405Z
+UID:decab982-2793-4453-a2f3-1a5aa1992b67
+DESCRIPTION:Am Montag\, den 14.12.\, findet im Leibnizhaus 3 ab 19 Uhr ein
+ e Österbar unter dem Motto Anti Repression statt. Hintergrund ist die Kri
+ tik an der Kriminalisierung von Antifaschist*innen\, unter anderem nach Pr
+ otesten gegen die rechtsoffene „Gemeinsam für Deutschland“-Demo in Re
+ utlingen im April 2025. Viele Betroffene erhalten nun Strafbefehle und mü
+ ssen sich vor Gericht verantworten. Mit der Österbar sollen Spenden gesam
+ melt werden\, um die Betroffenen zu unterstützen. Es wird dazu eingeladen
+ \, für den guten Zweck zu trinken und zu essen. Zusätzlich wird auf den 
+ zweiten Prozess aus dieser Reihe am 10.12. um 9.45 Uhr am Amtsgericht Tüb
+ ingen und auf solidarische Prozessbegleitung hingewiesen.
+LOCATION:Leibnizhaus 3 (LH3)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gemütlicher Filmabend mit The Big Lebowski in der Shedhalle\; Ein
+ lass 19:00 Uhr\, Film 20:00 Uhr.
+DTSTART:20260102T190000
+DTEND:20260102T235959Z
+DTSTAMP:20261210T033405Z
+UID:acc65694-3779-49cf-a166-75de20860af6
+DESCRIPTION:Die plattform:[no budget] e.V. lädt zum Filmabend ein. Gezeig
+ t wird The Big Lebowski\, eine Kult-Komödie der Coen-Brüder von 1998. Ei
+ nlass ist um 19:00 Uhr\, der Film beginnt um 20:00 Uhr. Eintritt gegen Spe
+ nde an der Abendkasse.
+LOCATION:Shedhalle\, Schlachthausstraße 13\, Tübingen
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Benefizkonzert mit GŸLLE und Senselessness\; gesammelt werden Spe
+ nden für eine Person in Wohnungsnot.
+DTSTART:20261219T200000
+DTEND:20261219T235959Z
+DTSTAMP:20261210T033405Z
+UID:8f75a1cc-30fb-43b0-8aa7-400570f1552f
+DESCRIPTION:Am 19.12. (Samstag) findet in der Lu15 ein Solikonzert statt. 
+ Es spielen GŸLLE und Senselessness. Doors: 20:00\, Noise: 21:00. GŸLLE s
+ pielt prodemokratisches Punkrock-Geballer mit herbem Bass und Gitarrenexze
+ ss. Senselessness spielen einen feministischen Mix aus Hardcore und Deathm
+ etal. Gesammelt werden Spenden für eine Person in Wohnungsnot.
+LOCATION:Lu15
+END:VEVENT
 END:VCALENDAR
