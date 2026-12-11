@@ -18751,4 +18751,22 @@ DESCRIPTION:Am 19.12. (Samstag) findet in der Lu15 ein Solikonzert statt.
  etal. Gesammelt werden Spenden für eine Person in Wohnungsnot.
 LOCATION:Lu15
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Soliparty gegen Repression mit Glitzer-Schnapsbar\, Trash-Tombola 
+ und Outfit-Contest.
+DTSTART:20261212T210000
+DTEND:20261212T235959Z
+DTSTAMP:20261211T060726Z
+UID:f1a4f290-85f7-4ee5-91b8-727b14a136de
+DESCRIPTION:🌈🎉🚀 SOLIPARTY 🥂🥳💞\n\n🔥 Repression wegtras
+ hen 🔥\n\n12.12.2026 | 21:00 Uhr | Lu15\n\nSpecials:\nGlitzer-Schnapsbar
+ \nTrash-Tombola\nOutfit-Contest\n\nWer in einem trashigen Outfit erscheint
+ \, bekommt einen Begrüßungsshot!\n\nIm April 2025 gab es Proteste gegen 
+ den Aufmarsch des rechten Bündnisses "Gemeinsam für Deutschland" in Reut
+ lingen. Im Zuge dessen kam es zu Aufeinandertreffen mit Cops\, wodurch nun
+  mehrere Freund*innen mit Repressionen zu kämpfen haben.\nMit den Einnahm
+ en aus der Party wollen wir die Betroffenen unterstützen.\n\nKommt und fe
+ iert mit uns!
+LOCATION:Lu15
+END:VEVENT
 END:VCALENDAR
