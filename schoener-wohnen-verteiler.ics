@@ -18769,4 +18769,19 @@ DESCRIPTION:🌈🎉🚀 SOLIPARTY 🥂🥳💞\n\n🔥 Repression wegtras
  iert mit uns!
 LOCATION:Lu15
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ein gemütlicher weihnachtlicher Nachmittag zum Durchatmen\, Aufw
+ ärmen und Genießen mit selbstgemachten Waffeln und warmem Punsch.
+DTSTART:20261219T120000
+DTEND:20261219T160000Z
+DTSTAMP:20261212T060649Z
+UID:708e21b1-fa67-4a5d-8b60-f7bd4fd6822b
+DESCRIPTION:Mitten im vorweihnachtlichen Trubel lädt der Bunte Buchladen 
+ zu einer kleinen Auszeit ein: Raus aus dem Gewusel in Tübingen\, rein in 
+ die Gemütlichkeit. Bei selbstgemachten Waffeln\, warmem Punsch und gemüt
+ licher Atmosphäre ist Zeit zum Durchatmen\, Aufwärmen\, Zusammensitzen u
+ nd Genießen – ob für eine kurze Pause oder einen ausgedehnten Nachmitt
+ agsbesuch.
+LOCATION:Bunter Buchladen e.V.\, Bursagasse 2\, 72070 Tübingen
+END:VEVENT
 END:VCALENDAR
