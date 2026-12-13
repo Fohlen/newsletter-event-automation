@@ -18784,4 +18784,59 @@ DESCRIPTION:Mitten im vorweihnachtlichen Trubel lädt der Bunte Buchladen
  agsbesuch.
 LOCATION:Bunter Buchladen e.V.\, Bursagasse 2\, 72070 Tübingen
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Antiweihnachtsmarkt und Winter Wonderland am 13.12. von 15 bis 20 
+ Uhr mit Glühwein\, Küfa\, Zines\, Handwerk\, Druckstation\, Büchertausc
+ h\, Lagerfeuer-Snacks und evtl. Feuershow.
+DTSTART:20261213T150000
+DTEND:20261213T200000Z
+DTSTAMP:20261213T045222Z
+UID:2becb5bf-a439-4431-bedc-04c5629854c8
+DESCRIPTION:Am 13.12. von 15 bis 20 Uhr finden der Antiweihnachtsmarkt der
+  Krone 👑 und das Wilhelma Winter Wonderland 🌲 statt. Beide Häuser b
+ ereiten ab 15 Uhr Glühwein\, heißen Apfel/Punsch und heiße Schokolade v
+ or. Es gibt Zines zum Stöbern und Winterkarten zum Verschenken. In der Wi
+ lhelma verkaufen verschiedene Künstler*innen Handwerk\; außerdem kann ma
+ n Grußkarten und Jutebeutel selbst bedrucken oder eigene Klamotten zum Be
+ drucken mitbringen. Für den Büchertausch können bereits gelesene Büche
+ r mitgebracht werden. Die Küfa wird zusammengelegt und in der Wilhelma ge
+ gen ca. 18 Uhr ausgegeben. Alles findet bedacht\, aber draußen statt\, mi
+ t Lagerfeuer\, Waffeln\, Crepes\, Kuchen und Stockbrot. Bei passendem Wett
+ er gibt es eine Feuershow. Fragen gerne über Insta an wilhelmagram.
+LOCATION:Krone und Wilhelma (beide Häuser\, draußen)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cinematic Post Jazz und experimenteller Noiserock im Taubenschlag\
+ , Kronenstraße 3\, Tübingen. Eintritt gegen Spende zugunsten von Polylux
+  e.V.
+DTSTART:20261201T190000
+DTEND:20261201T220000Z
+DTSTAMP:20261213T045222Z
+UID:107fbb8b-9e64-4116-aada-b81c1f5e8c83
+DESCRIPTION:Der Fagus spielt cinematic Post Jazz aus Tübingen: instrument
+ aler Doomjazz/Postrock zwischen laut und leise\, behutsam und krachig. Adu
+ lt Larva ist eine frische Tübinger Band mit experimentellem Noiserock als
+  Powerrocktrio. Doors 18:30\, Beginn 19:00 sharp\, Ende 22:00. Eintritt ge
+ gen Spende\; alle Einnahmen des Abends gehen an Polylux e.V. – das solid
+ arische Netzwerk für den anderen Osten.
+LOCATION:Taubenschlag\, Kronenstraße 3\, Tübingen
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:First Germany show by The Ammonites from Schaffhausen\, with roots
+  reggae\, ska\, lovers rock\, dub\, soul\, funk and rock\, plus WE DUB res
+ ident selectas warm-up and afterparty.
+DTSTART:20261218T200000
+DTEND:20261218T235959Z
+DTSTAMP:20261213T045222Z
+UID:44e94774-5af3-4594-99a3-1117bf70ad22
+DESCRIPTION:WE DUB Live Special ft. The Ammonites (CH) live at Epplehaus T
+ übingen. The Ammonites from Schaffhausen play handmade roots reggae inspi
+ red by the classic Studio One sound\, with ska\, lovers rock\, dub and tou
+ ches of soul\, funk and rock. Formerly Jah Pirates\, they perform under Th
+ e Ammonites since 2024\; their debut album "The Golden Rule" was released 
+ in August 2026. Warm-up and afterparty with wedub resident selectas on the
+  Crucial Vibes Soundsystem. Strictly conscious vibes\; no space for discri
+ minating mindsets or behaviour.
+LOCATION:Epplehaus Tübingen
+END:VEVENT
 END:VCALENDAR
