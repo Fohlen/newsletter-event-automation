@@ -35,15 +35,16 @@ jobs:
           uv sync --frozen
           uv tool install llm
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
-      - name: Configure DeepSeek models for llm
+      - name: Configure LLM endpoint and default model
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
         run: |
-          llm keys set deepseek --value "$OPENAI_API_KEY"
-          llm openai endpoint add https://api.deepseek.com/v1 -m deepseek-flash --key deepseek --supports-tools --vision --reasoning
-          llm openai endpoint add https://api.deepseek.com/v1 -m deepseek-chat --key deepseek --supports-tools
-          llm openai endpoint add https://api.deepseek.com/v1 -m deepseek-reasoner --key deepseek --supports-tools --reasoning
-          llm models default deepseek-flash
+          MODEL="${LLM_MODEL:-~deepseek-flash-latest}"
+          llm keys set edenai --value "$OPENAI_API_KEY"
+          llm openai endpoint add "$OPENAI_BASE_URL" -m "$MODEL" --key edenai --supports-tools --vision --reasoning
+          llm models default "$MODEL"
       - name: Install dependencies
         run: uv sync --locked --no-dev
       - name: Configure newsletter_automation
