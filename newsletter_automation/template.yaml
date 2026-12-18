@@ -12,3 +12,4 @@ system: |
   Required fields: title, summary, description, location, start.
 options:
   json_object: true
+  max_tokens: 2048

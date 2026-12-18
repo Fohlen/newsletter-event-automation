@@ -62,3 +62,13 @@ def test_prompt_model_cli(message_a, data_dir):
     assert entry.start.year == 2022
     assert entry.start.month == 12
     assert entry.start.day == 16
+
+
+def test_template_sets_max_tokens():
+    from llm.cli import load_template
+
+    template = load_template(str(TEMPLATE_PATH))
+    assert template.options is not None
+    max_tokens = template.options.get("max_tokens")
+    assert isinstance(max_tokens, int)
+    assert 0 < max_tokens <= 4096
