@@ -18871,4 +18871,31 @@ DESCRIPTION:Kurz vor Weihnachten öffnet die Fruchtschranne ihre Garage: A
  sind eingeladen vorbeizukommen\, zu plaudern und zu stöbern.
 LOCATION:Fruchtschranne\, Bei der Fruchtschranne 6\, 72070 Tübingen
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Veganes Weihnachtsessen der Sternplatz KüfA am 24.12.2026 ab 18 U
+ hr auf dem Sternplatz in Tübingen.
+DTSTART:20261224T180000
+DTEND:20261224T235959Z
+DTSTAMP:20261223T191620Z
+UID:eb79cf7d-824a-42ea-9ae2-5e6d83d0825f
+DESCRIPTION:Die Sternplatz KüfA veranstaltet am Donnerstag\, 24.12.2026\,
+  ab 18 Uhr auf dem Tübinger Sternplatz ein besonderes veganes Weihnachtse
+ ssen. Eingeladen sind alle\, die Weihnachten in guter Gesellschaft verbrin
+ gen möchten. Die KüfA findet regulär jeden Donnerstag gegen 18 Uhr stat
+ t\; am 31.12. gibt es das Essen ausnahmsweise bereits ab 14 Uhr.
+LOCATION:Sternplatz\, Tübingen
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Initiative für ein böllerfreies Silvester in Kooperation mit den
+  Schutzengeln Tübingen.
+DTSTART:20261231T000000
+DTEND:20261231T235959Z
+DTSTAMP:20261223T191620Z
+UID:478a270e-2eb9-4f19-a2d4-13678efe2000
+DESCRIPTION:Die Initiative „Tübingen hat keinen Knall“ setzt sich fü
+ r ein böllerfreies Silvester ein und möchte gemeinsam mit den Schutzenge
+ ln Tübingen mit einem Flyer auf die Schattenseiten von Silvester und Feue
+ rwerk aufmerksam machen. Unterstützung und Beteiligung sind willkommen.
+LOCATION:Tübingen
+END:VEVENT
 END:VCALENDAR
