@@ -18923,4 +18923,20 @@ DESCRIPTION:Letzte WE DUB in 2026 ✨ Wir feiern das Ende eines Jahres vol
  at Epplehaus\, or wherever!
 LOCATION:Epplehaus\, Tübingen
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Benefizparty mit drei DJs\, Cocktails\, Bowle und Tischkicker\; de
+ r gesamte Gewinn geht an den Flüchtlingsrat Sachsen-Anhalt.
+DTSTART:20260105T200000
+DTEND:20260105T235959Z
+DTSTAMP:20261228T001238Z
+UID:7a446899-4d73-41fb-9ec5-abf233b793db
+DESCRIPTION:Party mit drei DJs und drei Stilen: Selector Averell spielt Vi
+ nyl mit Ska und souligen Wurzeln\, DJ Magic Mar bringt Balkan und mehr\, D
+ J AI spielt Amapiano und verwandte Stile. Dazu gibt es Cocktails\, eine an
+ haltinische Bowle und einen Tischkicker. Einlass ab 20 Uhr\, Musik bis 3 U
+ hr\, Türen schließen um 5 Uhr. Eintritt gegen Spende. Der gesamte Gewinn
+  geht an den Flüchtlingsrat Sachsen-Anhalt\, der Geflüchtete berät\, un
+ terstützt und sich für deren Rechte einsetzt.
+LOCATION:Schelling 6\, Tübingen
+END:VEVENT
 END:VCALENDAR
