@@ -18939,4 +18939,40 @@ DESCRIPTION:Party mit drei DJs und drei Stilen: Selector Averell spielt Vi
  terstützt und sich für deren Rechte einsetzt.
 LOCATION:Schelling 6\, Tübingen
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Letzte musikalische Veranstaltung 2026 im Blauen Salon: Folk-Marat
+ hon-Kollaboration mit drei Folk-Acts\, Eintritt frei.
+DTSTART:20261230T200000
+DTEND:20261230T234500Z
+DTSTAMP:20261231T200947Z
+UID:40c36df2-0e97-4bd8-9487-d441508cb8ef
+DESCRIPTION:Der Blaue Salon sagt Danke für ein tolles musikalisches Jahr 
+ und lädt zur letzten musikalischen Veranstaltung 2026 ein: eine kleine Ko
+ llaboration mit dem Folk-Marathon in Tübingen. Am Mittwoch\, dem 30. Deze
+ mber\, treten drei Folk-Künstler*innen-Gruppen im Blauen Salon auf. Einla
+ ss: 20:00 Uhr. Programm: 20:30–21:30 Ladrões de Limões (Music of love 
+ and suffering in portuguese\, russian and other languages)\, 21:45–22:30
+  Antonio Saporito (Mediterrenean song writing)\, 22:45–23:45 Lyckliga (S
+ urprise). EINTRITT FREI!!!
+LOCATION:Blauer Salon
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kleidertausch von 19:00–21:00 Uhr und Barabend bis ca. Mitternac
+ ht im Wohnprojekt Nicaria\; spontanes Kommen ist möglich.
+DTSTART:20260123T190000
+DTEND:20260123T235959Z
+DTSTAMP:20261231T200947Z
+UID:d1114185-05aa-4993-8e1b-369a1534855a
+DESCRIPTION:Kleidertausch: 19:00–19:15 Uhr Kleiderabgabe\, 19:15–21:00
+  Uhr Tauschen\, Stöbern und Anprobieren. Bitte maximal 5 saubere\, gut er
+ haltene Kleidungsstücke pro Person mitbringen und pünktlich zur Abgabe k
+ ommen. Eine Garderobe ist vorhanden. Österbar ab 19:00 Uhr bis ca. Mitter
+ nacht mit Lagerfeuer\, Crepes\, heißer Schokolade\, Bier und alkoholfreie
+ n Getränken. Bitte fürs Lagerfeuer warm anziehen. Wer plant\, kann die P
+ ersonenzahl kurz per E-Mail an nicaria-kleidertausch@gmx.de melden\; spont
+ an kommen ist kein Problem. Freund*innen und Nachbar*innen sind willkommen
+ .
+LOCATION:Wohnprojekt Nicaria\, Schwabstr. 31\, 72074 Tübingen (Bus 10\, H
+ altestelle Kleiststr.)
+END:VEVENT
 END:VCALENDAR
